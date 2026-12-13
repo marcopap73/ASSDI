@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1120" width="800" height="1120" font-family="Helvetica, Arial, sans-serif">
+  <rect width="800" height="1120" fill="#fff"/>
+  <!-- Giardino -->
+  <rect x="270" y="30" width="480" height="220" fill="#e8f3e3"/>
+  <text x="510" y="150" font-size="26" fill="#4d7a3e" text-anchor="middle" letter-spacing="3">GIARDINO</text>
+
+  <!-- Pavimenti -->
+  <rect x="60" y="60" width="200" height="200" fill="#eef4f8"/>
+  <rect x="60" y="260" width="200" height="100" fill="#f6f6f2"/>
+  <rect x="60" y="360" width="200" height="200" fill="#f3efe8"/>
+  <rect x="60" y="560" width="220" height="440" fill="#faf6ee"/>
+  <rect x="260" y="260" width="440" height="740" fill="#fbf9f4"/>
+
+  <!-- Scale -->
+  <g stroke="#555" stroke-width="1.5">
+    <rect x="62" y="264" width="46" height="92" fill="#e4e4e4"/>
+    <line x1="62" y1="279" x2="108" y2="279"/><line x1="62" y1="294" x2="108" y2="294"/>
+    <line x1="62" y1="309" x2="108" y2="309"/><line x1="62" y1="324" x2="108" y2="324"/>
+    <line x1="62" y1="339" x2="108" y2="339"/>
+  </g>
+
+  <!-- Muri perimetrali e interni (spessore) -->
+  <g stroke="#222" stroke-width="8" stroke-linecap="square" fill="none">
+    <!-- Bagno -->
+    <polyline points="60,260 60,60 260,60 260,260"/>
+    <line x1="60" y1="260" x2="120" y2="260"/><line x1="200" y1="260" x2="260" y2="260"/>
+    <!-- Lato sinistro -->
+    <line x1="60" y1="260" x2="60" y2="1000"/>
+    <!-- Ripostiglio -->
+    <line x1="60" y1="360" x2="120" y2="360"/><line x1="200" y1="360" x2="260" y2="360"/>
+    <line x1="60" y1="560" x2="260" y2="560"/>
+    <!-- Parete disimpegno/cucina con porta -->
+    <line x1="260" y1="260" x2="260" y2="280"/><line x1="260" y1="340" x2="260" y2="560"/>
+    <!-- Parete nord cucina (porta a vetri) -->
+    <line x1="260" y1="260" x2="400" y2="260"/><line x1="500" y1="260" x2="700" y2="260"/>
+    <!-- Parete est (finestra) -->
+    <line x1="700" y1="260" x2="700" y2="560"/><line x1="700" y1="640" x2="700" y2="1000"/>
+    <!-- Parete sud (porta di casa) -->
+    <line x1="60" y1="1000" x2="300" y2="1000"/><line x1="390" y1="1000" x2="700" y2="1000"/>
+  </g>
+
+  <!-- Divisione salotto / cucina (open space) -->
+  <line x1="280" y1="560" x2="280" y2="1000" stroke="#888" stroke-width="2" stroke-dasharray="8 8"/>
+
+  <!-- Porte (anta + arco) -->
+  <g stroke="#333" stroke-width="2" fill="none">
+    <!-- Bagno -->
+    <line x1="120" y1="260" x2="120" y2="180"/><path d="M120,180 A80,80 0 0 1 200,260"/>
+    <!-- Ripostiglio -->
+    <line x1="120" y1="360" x2="120" y2="440"/><path d="M120,440 A80,80 0 0 0 200,360"/>
+    <!-- Disimpegno -> cucina -->
+    <line x1="260" y1="280" x2="320" y2="280"/><path d="M320,280 A60,60 0 0 1 260,340"/>
+    <!-- Porta di casa -->
+    <line x1="300" y1="1000" x2="300" y2="910"/><path d="M300,910 A90,90 0 0 1 390,1000"/>
+  </g>
+  <!-- Porta a vetri -->
+  <g stroke="#3b7fb6" stroke-width="2">
+    <line x1="400" y1="256" x2="500" y2="256"/><line x1="400" y1="264" x2="500" y2="264"/>
+    <line x1="450" y1="252" x2="450" y2="268"/>
+  </g>
+  <!-- Finestra -->
+  <g stroke="#3b7fb6" stroke-width="2">
+    <line x1="696" y1="560" x2="696" y2="640"/><line x1="704" y1="560" x2="704" y2="640"/>
+    <line x1="692" y1="560" x2="708" y2="560"/><line x1="692" y1="640" x2="708" y2="640"/>
+  </g>
+
+  <!-- Etichette -->
+  <g fill="#222" text-anchor="middle">
+    <text x="160" y="150" font-size="20" font-weight="bold">BAGNO</text>
+    <text x="185" y="315" font-size="13">Disimpegno</text>
+    <text x="85" y="378" font-size="11" fill="#555">scale ↑</text>
+    <text x="160" y="490" font-size="18" font-weight="bold">RIPOSTIGLIO</text>
+    <text x="170" y="790" font-size="20" font-weight="bold">SALOTTO</text>
+    <text x="490" y="620" font-size="20" font-weight="bold">CUCINA</text>
+  </g>
+  <g fill="#3b7fb6" font-size="12" text-anchor="middle">
+    <text x="450" y="245">porta a vetri</text>
+    <text x="740" y="605">finestra</text>
+  </g>
+  <text x="345" y="1030" font-size="13" text-anchor="middle" fill="#222">Ingresso – porta di casa ↑</text>
+
+  <text x="60" y="1095" font-size="11" fill="#777">Schema non in scala – ricavato da schizzo a mano. Tratteggio = divisione indicativa open space.</text>
+</svg>
